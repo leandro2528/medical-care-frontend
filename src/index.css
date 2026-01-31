@@ -11,3 +11,26 @@ code {
   font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
     monospace;
 }
+
+.dashboard-card {
+  border-radius: 16px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.dashboard-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* Gradientes */
+.patients-card {
+  background: linear-gradient(135deg, #4e73df, #224abe);
+}
+
+.doctors-card {
+  background: linear-gradient(135deg, #1cc88a, #13855c);
+}
+
+.reports-card {
+  background: linear-gradient(135deg, #f6c23e, #dda20a);
+}
